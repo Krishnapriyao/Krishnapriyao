@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there! 👋 I'm Krishnapriya O
 
-<!--
-**Krishnapriyao/Krishnapriyao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics and Computer Engineering Undergraduate
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+Hello World,
+
+I am passionate about building intelligent systems using Artificial Intelligence, Computer Vision, Embedded Systems, and IoT. I enjoy solving real-world problems through technology while continuously learning and exploring new innovations.
+
+Currently pursuing my Bachelor's degree in Electronics and Computer Engineering at Amrita School of Engineering, Bengaluru.
+
+Happy Learning!
